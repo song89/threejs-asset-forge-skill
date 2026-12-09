@@ -1,0 +1,14 @@
+# 의존성: 첫 실행 때 npm install 로 설치됨
+node_modules/
+
+# 도구 임시 파일 / 로그
+.playwright-mcp/
+*.log
+
+# 에셋이 base64로 들어간 결과 HTML: 사실상 에셋 재배포이므로 올리지 않는다
+*_swapped*.html
+
+# 로컬 작업 폴더(예제 HTML, 내려받은 3D 에셋): 용량이 크고(GitHub 파일당 100MB 제한) 제작자 라이선스상 재배포가 안 될 수 있다
+/assets/
+/html/
+/examples/

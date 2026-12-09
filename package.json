@@ -1,0 +1,8 @@
+{
+  "name": "threejs-asset-forge-tools",
+  "private": true,
+  "description": "threejs-asset-forge 스킬용 변환 도구 (assimpjs WASM)",
+  "dependencies": {
+    "assimpjs": "^0.0.10"
+  }
+}
